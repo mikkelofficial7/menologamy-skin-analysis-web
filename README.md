@@ -1,4 +1,4 @@
-# AI-assisted skin-care advisor
+# MEN/O/LOGAMY - Skin analysis advisor for Men
 
 AI-assisted skin-care advisor: a mobile-first web app that scans a user's skin
 via their camera, matches it (plus an onboarding quiz) against a real product
@@ -6,7 +6,7 @@ catalog, and surfaces personalized routines and chat-based product advice.
 
 ## Screenshots
 
-<img src="1.png" width="250" alt="Screenshot 1"><img src="2.png" width="250" alt="Screenshot 2"><img src="3.png" width="250" alt="Screenshot 3"><img src="4.png" width="250" alt="Screenshot 4"><img src="5.png" width="250" alt="Screenshot 5">
+<img src="1.png" width="220" alt="Screenshot 1"><img src="2.png" width="220" alt="Screenshot 2"><img src="3.png" width="220" alt="Screenshot 3"><img src="4.png" width="220" alt="Screenshot 4"><img src="5.png" width="220" alt="Screenshot 5">
 
 ## Monorepo layout
 
