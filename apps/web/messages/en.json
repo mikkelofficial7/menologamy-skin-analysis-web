@@ -1,0 +1,468 @@
+{
+  "common": {
+    "appName": "Men/o/logamy",
+    "continue": "Continue",
+    "skip": "Skip",
+    "back": "Back",
+    "viewAll": "View All",
+    "seeAll": "See all",
+    "yes": "Yes",
+    "no": "No",
+    "apply": "Apply",
+    "cancel": "Cancel"
+  },
+  "nav": {
+    "signIn": "Sign In",
+    "welcome": "Welcome",
+    "skinScan": "Skin Scan",
+    "recheckSkin": "Recheck Your Skin",
+    "scanning": "Scanning",
+    "diagnosticReport": "Skin Report",
+    "skinType": "Skin Type",
+    "concerns": "Concerns",
+    "sensitivities": "Sensitivities",
+    "lifestyle": "Lifestyle",
+    "goals": "Goals",
+    "analyzing": "Analyzing",
+    "yourRoutine": "Your Routine",
+    "productDetail": "Product Detail",
+    "shopProducts": "Shop Products",
+    "matchedToScan": "Shop Products · Matched to Your Scan",
+    "savedProducts": "Saved Product",
+    "allSavedProducts": "All Saved Product",
+    "emptySaved": "Empty Saved",
+    "aiAdvisor": "AI Advisor",
+    "chatHistory": "Conversation History",
+    "chatHistoryDetail": "Conversation",
+    "progressTracker": "Progress Tracker",
+    "progressHistory": "Your progress history",
+    "profile": "Profile",
+    "yourCart": "Your Cart",
+    "tabRoutine": "Routine",
+    "tabShop": "Shop",
+    "tabAdvisor": "Advisor",
+    "tabProgress": "Progress",
+    "tabProfile": "Profile",
+    "sessionExpired": "Welcome, user"
+  },
+  "login": {
+    "brand": "Men/o/logamy",
+    "brandTagline": "Your Skin, Your Strength, Your Confidence",
+    "close": "Close",
+    "eyebrow": "Skin Analysis",
+    "heroLine1": "Know Your Skin,",
+    "heroLine2": "Care Better",
+    "tagline": "Scan your skin, meet your AI advisor, and get a routine built from real diagnostic data.",
+    "feature1": "Analyze Skin Condition",
+    "feature2": "Understand Your Needs",
+    "feature3": "Get Personalized Tips",
+    "poweredBy": "Powered by AI",
+    "poweredTagline": "Advanced skin analysis for healthier, more radiant skin.",
+    "title": "Men/o/logamy",
+    "signInGoogle": "Sign in with Google",
+    "or": "or",
+    "continueGuest": "Continue as Guest",
+    "legal": "By continuing you agree to the Terms & acknowledge this app provides cosmetic guidance, not medical diagnosis."
+  },
+  "welcome": {
+    "eyebrow": "Skin Analysis",
+    "title": "Understand Your Skin, Care for It Better",
+    "subtitle": "Discover what your skin needs with a quick AI-powered face scan. Get personalized insights into visible skin concerns, track changes over time, and find skincare products and routines that fit your skin.",
+    "subtitleBold": "Take our short 2 minutes skin analysis detection journey. Result auto generated - no need to wait.",
+    "feature1": "Spot Concerns",
+    "feature2": "Track Progress",
+    "feature3": "Personalized Routine",
+    "startScan": "Start Skin Scan"
+  },
+  "scan": {
+    "stepLabel": "AI skin check",
+    "title": "Center your face in the frame",
+    "subtitle": "Good lighting, no makeup, neutral expression. Your photo is processed securely and never shared.",
+    "centerPrompt": "Align your face inside the oval guide",
+    "progressLabel": "Analyzing your skin",
+    "statusMapping": "Finding your face & skin zones…",
+    "statusCalibrating": "Checking lighting & shine…",
+    "statusTzone": "Looking at pores & oil on your T-zone…",
+    "statusCheeks": "Checking cheek smoothness & redness…",
+    "statusCompiling": "Putting your skin report together…",
+    "statusComplete": "Done — opening your report…",
+    "uploadPrompt": "Camera unavailable — upload a photo instead",
+    "errorCamera": "Unable to access the camera. Check permissions or upload a photo.",
+    "errorNoFace": "No face detected. Center your face in the oval and try again.",
+    "errorGeneric": "Couldn't analyze the photo. Make sure the skin-scan service is running.",
+    "flipCamera": "Flip camera",
+    "skipScan": "Skip scan, continue with quiz",
+    "lightOk": "Light: Good",
+    "lightDim": "Light: Too dim",
+    "lightGlare": "Light: Glare",
+    "sharpOk": "Sharp: Steady",
+    "sharpBlur": "Sharp: Motion blur",
+    "poseOk": "Pose: Centered",
+    "poseNoFace": "Pose: No face",
+    "poseOffCenter": "Pose: Off-center",
+    "poseTooFar": "Pose: Too far",
+    "poseTooClose": "Pose: Too close",
+    "poseTurned": "Pose: Turned",
+    "poseLoading": "Pose: Loading…",
+    "poseUnavailable": "Pose: Off",
+    "colorNeutral": "Color: Neutral",
+    "colorWarm": "Color: Warm light",
+    "colorCool": "Color: Cool light",
+    "guideDim": "Lighting too dim · Move to brighter daylight",
+    "guideGlare": "Glare detected · Avoid direct flash or reflections",
+    "guideBlur": "Camera motion detected · Hold still",
+    "guideOffCenter": "Center your face inside the oval",
+    "guideTooFar": "Move a little closer",
+    "guideTooClose": "Move back a little",
+    "guideTurned": "Look straight at the camera",
+    "guideManual": "Center your face in the oval, then tap the shutter",
+    "zoneForehead": "Forehead",
+    "zoneUnderEye": "Under-eye",
+    "zoneNose": "Nose",
+    "zoneLeftCheek": "L-Cheek",
+    "zoneRightCheek": "R-Cheek",
+    "zoneChin": "Chin",
+    "severityLow": "Mild",
+    "severityMedium": "Moderate",
+    "severityHigh": "Noticeable",
+    "errorFaceTooSmall": "Your face is too small in the photo. Move closer or use a sharper photo.",
+    "errorNoSkin": "We couldn't see enough skin. Move hair or anything covering your face.",
+    "errorTooDark": "The photo is too dark. Move to brighter, even light and try again.",
+    "errorTooBlurry": "The photo is blurry. Hold still and try again.",
+    "guideHold": "Perfect — hold still…",
+    "guideMoveLeft": "Move a little to the left",
+    "guideMoveRight": "Move a little to the right",
+    "guideMoveUp": "Move up a little",
+    "guideMoveDown": "Move down a little",
+    "stepPosition": "Position",
+    "stepHold": "Hold still",
+    "stepAnalyze": "Analyze",
+    "handsFreeHint": "Hands-free — the photo is taken automatically when everything looks good.",
+    "takePhotoNow": "Take photo now",
+    "uploadPhoto": "Upload photo"
+  },
+  "scanning": {
+    "title": "Mapping facial landmarks…",
+    "subtitle": "Segmenting zones — forehead, under-eyes, cheeks, chin, nose."
+  },
+  "diagnostic": {
+    "stepLabel": "Your skin report",
+    "overall": "Overall",
+    "hydration": "Hydration",
+    "elasticity": "Elasticity",
+    "pigmentation": "Pigmentation",
+    "texture": "Texture",
+    "pores": "Pores",
+    "disclaimer": "This is a cosmetic check from one photo, not a medical diagnosis. Lighting and camera can affect results — see a dermatologist for any medical concern.",
+    "continueProfile": "Get my routine",
+    "submitScan": "Save to progress",
+    "retakeScan": "Retake scan",
+    "noReportTitle": "No scan result available",
+    "noReportSubtitle": "Take a skin scan first and your skin report will appear here.",
+    "outOf100": "out of 100",
+    "bands": {
+      "great": "Great",
+      "good": "Good",
+      "fair": "Fair",
+      "needsCare": "Needs care"
+    },
+    "verdict": {
+      "great": {
+        "title": "Your skin looks great",
+        "body": "Healthy and balanced overall — keep doing what you're doing."
+      },
+      "good": {
+        "title": "Your skin looks good",
+        "body": "In good shape overall, with a couple of things to care for."
+      },
+      "fair": {
+        "title": "A few areas need care",
+        "body": "Some areas could use attention — your routine will focus on them."
+      },
+      "needsCare": {
+        "title": "Let's give your skin some care",
+        "body": "Several areas need attention. Your matched routine will target them first."
+      }
+    },
+    "strongest": "Strongest: {metric}",
+    "focusOn": "Focus on: {metric}",
+    "faceMapTitle": "Your face map",
+    "faceMapHint": "Numbered spots on your photo match the list. Tap one to highlight it.",
+    "areasTitle": "Areas to watch",
+    "noAreasTitle": "Nothing stood out",
+    "noAreasBody": "No single area stood out in this scan. Nice!",
+    "areas": {
+      "forehead_shine": {
+        "title": "Forehead shine",
+        "body": "Your forehead and nose look shiny — a sign of an oily T-zone.",
+        "tip": "A light, oil-free moisturizer and a BHA cleanser can help."
+      },
+      "under_eye": {
+        "title": "Under-eyes",
+        "body": "The skin under your eyes looks darker than your cheeks.",
+        "tip": "Sleep, daily sunscreen and an eye cream with caffeine or vitamin C may help."
+      },
+      "cheek_texture": {
+        "title": "Cheek texture",
+        "body": "Your cheeks show some bumps or uneven texture.",
+        "tip": "Gentle exfoliation (AHA/BHA) 2–3 times a week can smooth it."
+      },
+      "cheek_redness": {
+        "title": "Cheek redness",
+        "body": "There are redder patches on your cheeks.",
+        "tip": "Calming ingredients like centella or niacinamide help; skip harsh scrubs."
+      },
+      "nose_pores": {
+        "title": "Nose pores",
+        "body": "The pores around your nose look more visible.",
+        "tip": "Salicylic acid (BHA) or niacinamide helps keep pores clear."
+      }
+    },
+    "severity": {
+      "low": "Mild",
+      "medium": "Moderate",
+      "high": "Noticeable"
+    },
+    "scoresTitle": "Your skin scores",
+    "scaleHint": "0–100 · higher is better",
+    "metrics": {
+      "hydration": {
+        "what": "How smooth and supple your skin's surface looks. Dry skin looks rougher and duller.",
+        "tip": "Use a hydrating serum (hyaluronic acid) and a moisturizer every day."
+      },
+      "elasticity": {
+        "what": "How few fine lines show on your forehead and under your eyes.",
+        "tip": "Daily sunscreen and a gentle retinoid at night help with fine lines."
+      },
+      "pigmentation": {
+        "what": "How even your skin tone is — fewer dark spots and marks score higher.",
+        "tip": "Daily SPF plus vitamin C or niacinamide helps even out tone."
+      },
+      "texture": {
+        "what": "How smooth your cheeks look — fewer bumps and rough patches score higher.",
+        "tip": "Gentle exfoliation (AHA/BHA) 2–3 times a week smooths texture."
+      },
+      "pores": {
+        "what": "How visible the pores on your nose are — less visible scores higher.",
+        "tip": "Salicylic acid (BHA) or niacinamide helps keep pores clear."
+      }
+    },
+    "tipLabel": "Tip",
+    "nextTitle": "Next: your matched routine",
+    "nextBody": "Answer 5 quick questions and we'll match products to these results.",
+    "checkinNextTitle": "Save this check-in",
+    "checkinNextBody": "Add this scan to your progress so you can compare it over time."
+  },
+  "quiz": {
+    "stepOf": "Step {step} of 5 — {section}",
+    "skinProfile": "Skin Profile",
+    "lifestylePreferences": "Lifestyle Preferences",
+    "skinType": {
+      "title": "What's your skin type?",
+      "subtitle": "Choose the option that best describes how your skin usually feels.",
+      "options": {
+        "oily": "Oily",
+        "dry": "Dry",
+        "combination": "Combination",
+        "sensitive": "Sensitive",
+        "normal": "Normal",
+        "notSure": "Not Sure"
+      }
+    },
+    "concerns": {
+      "title": "What are your top concerns?",
+      "subtitle": "Select all that apply — this shapes your routine's active ingredients.",
+      "options": {
+        "acne": "Acne & Breakouts",
+        "aging": "Fine Lines & Aging",
+        "darkSpots": "Dark Spots / Hyperpigmentation",
+        "dryness": "Dryness & Dehydration",
+        "redness": "Redness & Irritation",
+        "pores": "Large Pores"
+      }
+    },
+    "sensitivities": {
+      "title": "Any allergies or sensitivities?",
+      "subtitle": "We cross-check every product's INCI ingredient list against these.",
+      "options": {
+        "fragrance": "Fragrance",
+        "retinoids": "Retinoids",
+        "essentialOils": "Essential Oils",
+        "eczema": "Eczema-Prone Skin",
+        "chemicalSunscreens": "Chemical Sunscreens",
+        "none": "None of these",
+        "notSure": "Not sure"
+      }
+    },
+    "lifestyle": {
+      "title": "A few lifestyle details",
+      "subtitle": "Climate, Smoking and Alcohol affect formulation and shape what we recommend.",
+      "climate": "Climate",
+      "climateHumid": "Humid",
+      "climateDry": "Dry",
+      "climateCold": "Cold",
+      "climateHot": "Hot",
+      "climateWarm": "Warm",
+      "climateRainy": "Rainy",
+      "climateWindy": "Windy",
+      "smokingRoutine": "Smoking routine",
+      "alcoholRoutine": "Alcohol routine",
+      "routineStepNo": "No",
+      "routineStepRarely": "Rarely",
+      "routineStepOften": "Often",
+      "routineStepHabit": "Habit",
+      "monthlyBudget": "Monthly Budget",
+      "productPreferences": "Product Preferences",
+      "productPreferencesHint": "(you can change it later)",
+      "healthyClearProtectedSkin": "Healthy, clear & protected skin",
+      "naturalFreshEffortlessAppearance": "Natural, fresh & effortless appearance",
+      "practicalComfortableAffordableProducts": "Practical, comfortable & affordable products"
+    },
+    "goals": {
+      "title": "What's your main goal?",
+      "subtitle": "Pick one focus — your routine will prioritize this first.",
+      "mainGoal": "My skin goal",
+      "options": {
+        "clearSkin": "Clear Skin",
+        "antiAging": "Anti-Aging",
+        "evenTone": "Even Tone",
+        "hydration": "Hydration"
+      },
+      "buildRoutine": "Build My Routine"
+    }
+  },
+  "analyzing": {
+    "title": "Running RAG product match…",
+    "subtitle": "Cross-referencing scan metrics, allergies, climate & budget against the ingredient vector database."
+  },
+  "routine": {
+    "profileSummary": "{skinType} · {concern} · {preference}",
+    "am": "AM Routine",
+    "pm": "PM Routine",
+    "disclaimer": "Layering order follows pH & solubility rules. Advisory only — not a medical treatment plan.",
+    "shopProducts": "Shop Products",
+    "askAdvisor": "Ask the Advisor",
+    "preferenceHealthy": "Healthy Skin",
+    "preferenceNatural": "Natural Look",
+    "preferencePractical": "Practical Value",
+    "preferenceNone": "No preference"
+  },
+  "product": {
+    "shade": "Shade",
+    "size": "Size",
+    "outOfStock": "Out of Stock",
+    "whyRecommend": "Why We Recommend This",
+    "ingredientSafety": "Ingredient Safety Check (INCI)",
+    "layeringCompatibility": "Layering Compatibility",
+    "viewAlternatives": "View Alternatives",
+    "backToRoutine": "Back to Routine",
+    "addToCart": "Add to Cart",
+    "added": "✓ Added to Cart",
+    "saveProduct": "♡ Save Product",
+    "saved": "♥ Saved",
+    "share": "Share",
+    "close": "Close",
+    "copyLink": "Copy link",
+    "linkCopied": "Link copied!",
+    "linkCopyFailed": "Couldn't copy link"
+  },
+  "shop": {
+    "filters": {
+      "all": "All",
+      "cleansers": "Cleansers",
+      "serums": "Serums",
+      "moisturizers": "Moisturizers",
+      "spf": "SPF",
+      "healthyClearProtectedSkin": "Healthy, clear & protected skin",
+      "naturalFreshEffortlessAppearance": "Natural, fresh & effortless appearance",
+      "practicalComfortableAffordableProducts": "Practical, comfortable & affordable products"
+    },
+    "matchedToScan": "Matched to Your Scan",
+    "browseCatalog": "Browse Catalog",
+    "addToCart": "Add to Cart",
+    "added": "✓ Added"
+  },
+  "chat": {
+    "placeholder": "Ask about ingredients, routines…",
+    "aiPick": "AI Pick · based on photo",
+    "clearChat": "Clear Chat",
+    "noConversations": "No conversations yet — start chatting with your AI advisor.",
+    "clearConfirmTitle": "Start a new chat?",
+    "clearConfirm": "This starts a fresh conversation. Your current chat is saved and still viewable in Conversation History."
+  },
+  "progress": {
+    "stepLabel": "Routine Builder & Tracker",
+    "title": "Your Progress",
+    "subtitle": "Weekly photo check-ins compared against your baseline scan.",
+    "baseline": "Baseline",
+    "uploadCheckIn": "＋ Upload This Week's Check-In Photo",
+    "askAboutProgress": "Ask Advisor About My Progress",
+    "checkInStepLabel": "Weekly Progress Check-In",
+    "checkInTitle": "Center your face in the frame",
+    "checkInSubtitle": "Same conditions as your baseline scan help the comparison stay accurate — good lighting, no makeup, neutral expression.",
+    "seeAll": "See all progress",
+    "historyEmpty": "No progress history yet — complete a scan to see it here.",
+    "progressNo": "Progress {n}",
+    "scoreOutOf": "{n} out of 100",
+    "scoreTip": {
+      "great": "Your skin looks great — keep it up.",
+      "good": "Good shape overall, keep going.",
+      "fair": "A few areas still need care.",
+      "needsCare": "Needs extra attention this week."
+    },
+    "yourPdfReport": "Your PDF Report",
+    "chooseAction": "Choose action",
+    "previewError": "Couldn't load the report preview. You can still download it below.",
+    "downloadNow": "Download now",
+    "sendToMyEmail": "Send to my email",
+    "submit": "Submit",
+    "downloadReady": "Your report is downloading.",
+    "emailSent": "Your report has been sent to your email.",
+    "emailUnavailable": "Email isn't available right now. Please try downloading instead.",
+    "actionFailed": "Something went wrong. Please try again."
+  },
+  "profile": {
+    "realtimeLocation": "Get Realtime Location",
+    "realtimeLocationPending": "Waiting for your first location update…",
+    "preferences": "Preferences",
+    "edit": "Edit",
+    "viewAll": "All Saved Products",
+    "healthyClearProtectedSkin": "Healthy, clear & protected skin",
+    "naturalFreshEffortlessAppearance": "Natural, fresh & effortless appearance",
+    "practicalComfortableAffordableProducts": "Practical, comfortable & affordable products",
+    "savedProducts": "Saved Products",
+    "yourCart": "Your Cart",
+    "viewCart": "View Cart ({count})",
+    "changeLanguage": "Change Language",
+    "account": "Account",
+    "sendReportToEmail": "Send My Report to Email",
+    "sendReportToEmailUnavailable": "Email reports aren't available right now — ask the team to finish SMTP setup.",
+    "logout": "Logout",
+    "logoutConfirmTitle": "Log out?",
+    "logoutConfirmMessage": "Are you sure you want to log out?",
+    "scanScore": "Scan Score",
+    "dayStreak": "Day Streak",
+    "flaggedAllergen": "Flagged Allergen",
+    "avatarTooLarge": "Please choose an image 5MB or smaller.",
+    "avatarUnsupported": "Please choose a PNG or JPEG image."
+  },
+  "cart": {
+    "title": "Your Cart",
+    "itemCount": "{count} Items",
+    "subtitle": "Items from your routine & shop browsing — ready whenever you are.",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "continueShopping": "Continue Shopping"
+  },
+  "toast": {
+    "addedToCart": "{name} is added to your cart",
+    "addedToSaved": "Added to Saved Products",
+    "removedFromSaved": "Removed from Saved Products"
+  },
+  "email": {
+    "pdfTitle": "Your Skin Scan Report",
+    "pdfScannedOn": "Scanned on {date}"
+  }
+}
